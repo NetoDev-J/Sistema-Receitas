@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="divh1">
+      <h1>Receitas</h1>
+    </div>
+
+  <form id="formReceita">
+
+    <input
+      type="text"
+      id="nome"
+      placeholder="Nome:"
+      required
+    >
+
+    <input
+      type="text"
+      id="ingredientes"
+      placeholder="Ingredientes:"
+      required
+    >
+
+    <input
+      type="text"
+      id="modo_preparo"
+      placeholder="Modo de Preparo:"
+      required
+    >
+
+    <input
+      type="text"
+      id="tempo_preparo"
+      placeholder="Tempo de Preparo:"
+      required
+    >
+
+  
+      <button type="submit" id="botaoSalvar">
+        Salvar Receita
+      </button>
+
+
+  </form>
+
+  <div id="loading">
+    Carregando...
+  </div>
+
+  <div id="listaReceitas"></div>
+
+   <script src="script.js"></script> 
+</body>
+</html>

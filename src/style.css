@@ -1,0 +1,161 @@
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    margin: 0;
+    color: #f1f1f1;
+}
+
+/* HEADER */
+#divh1{
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    height: 70px;
+    width: 100%;
+    position: sticky;
+    top:0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+#divh1 h1{
+    margin:0;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* FORM */
+#formReceita{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    border-radius:12px;
+    padding: 16px;
+    margin: 30px auto;
+    max-width: 400px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+#formReceita input{
+    border-radius: 8px;
+    padding: 10px;
+    border:none;
+    outline: none;
+
+    background: rgba(255,255,255,0.1);
+    color: white;
+
+    transition: 0.2s;
+}
+
+#formReceita input:focus{
+    background: rgba(255,255,255,0.2);
+}
+
+/* BOTÃO */
+#botaoSalvar{
+    font-size: 16px;
+    font-weight: 500;
+
+    background: linear-gradient(135deg, #4CAF50, #45a049);
+    color: white;
+
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+#botaoSalvar:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* LISTA */
+#listaReceitas{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+
+    padding: 18px;
+    border-radius: 12px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+/* TITULO */
+.card h3{
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+.card p{
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* BOTÕES */
+.card button {
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+
+    transition: 0.2s;
+}
+
+/* EDITAR */
+.card button:first-of-type {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.card button:first-of-type:hover {
+    background-color: #45a049;
+}
+
+/* EXCLUIR */
+.card button:last-of-type {
+    background-color: #e53935;
+    color: white;
+}
+
+.card button:last-of-type:hover {
+    background-color: #c62828;
+}
